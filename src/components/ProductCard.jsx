@@ -25,7 +25,6 @@ import { motion } from "framer-motion";
         variants={itemVariant}
         className="group bg-surface rounded-[2rem] shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-500 flex flex-col h-full overflow-hidden relative border border-border"
         >
-        {/* Image Container */}
         <div className="relative overflow-hidden h-64 w-full bg-background p-6 flex items-center justify-center">
             <motion.img
             whileHover={{ scale: 1.1, rotate: 2 }}
@@ -37,7 +36,6 @@ import { motion } from "framer-motion";
                 e.target.src = "https://via.placeholder.com/300x200?text=No+Image";
             }}
             />
-            {/* Quick Add Overlay */}
             <div className="absolute inset-0 bg-black/5 dark:bg-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
         </div>
 
